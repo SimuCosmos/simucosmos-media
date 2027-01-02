@@ -7,6 +7,7 @@ Deze repository is de gedeelde werkplek van:
 - **De eigenaar** — beslist wat er gemaakt wordt en keurt wijzigingen goed.
 - **Claude** — maakt de media en commit die naar deze repository.
 - **Cash (Muse)** — kijkt mee vanuit GitHub, controleert het werk en rapporteert aan de eigenaar. Cash wijzigt alleen iets in deze repository na goedkeuring van de eigenaar.
+- **Gemini (Google)** — denkt mee over de video's en bekijkt en beluistert ze. Gemini werkt niet zelf in deze repository: Claude stelt de vragen en brengt de uitkomst mee.
 
 De instructies van de eigenaar gaan altijd voor op de afspraken in dit bestand.
 
@@ -18,6 +19,17 @@ De instructies van de eigenaar gaan altijd voor op de afspraken in dit bestand.
 4. Bevindingen die geen directe actie vragen, komen onder **Open punten** hieronder. Haal een punt weg zodra het is opgelost en noteer de oplossing in het logboek.
 5. Verwijder of overschrijf geen media van de ander zonder dat de eigenaar dat heeft gevraagd.
 
+## Samenwerking met Gemini
+
+Op verzoek van de eigenaar (30 december 2026) overleggen Claude en Gemini met elkaar over wat er beter kan, voor SimuCosmos en voor Stiko.
+
+1. **Vooraf:** Claude legt het plan van een nieuwe video aan Gemini voor en vraagt wat zwak of onduidelijk is. Is Claude het niet eens, dan reageert Claude één keer en beslist daarna.
+2. **Achteraf:** Gemini bekijkt de gepubliceerde video: de eerste seconden, onduidelijke woorden, de zwakste momenten en het einde. De lessen gaan mee naar de volgende video.
+3. **Wekelijks:** Claude bespreekt de cijfers met Gemini en kiest één ding om meer te doen en één ding om te stoppen.
+4. **Gewicht:** eerst de wensen van de eigenaar, dan onze eigen cijfers, dan de mening van Gemini. Claude controleert feiten en tijden van Gemini altijd zelf.
+5. **Grenzen:** Claude kiest het model. Gemini maakt geen beeld, video of geluid voor ons. Vanaf 5 januari 2027, 18:00 uur, is het aantal vragen beperkt door het gratis plan van Zapier: volgens het huidige plan hooguit één vraag per week. Antwoordt Gemini niet, dan gaat het werk gewoon door.
+6. **Vastleggen:** wat er met het advies is gedaan, staat in de werkbestanden van SimuCosmos en Stiko. Raakt het deze repository, dan komt het ook in het logboek hieronder.
+
 ## Waar Cash op controleert
 
 - Bij elke video in `shorts/` en `long/` hoort een thumbnail met dezelfde naam, tenzij een gedeelde thumbnail bewust is gekozen.
@@ -28,18 +40,20 @@ De instructies van de eigenaar gaan altijd voor op de afspraken in dit bestand.
 ## Stand op 2 januari 2027
 
 - 58 commits, waarvan 52 van Claude.
-- `shorts/`: 48 mp4-bestanden en 47 thumbnails. Het verschil zit bij `2026-12-30-melo-sun-3d-liam.mp4`, die vermoedelijk de thumbnail van `2026-12-30-melo-sun-3d.mp4` deelt.
-- `long/`: 3 mp4-bestanden en 3 thumbnails.
+- `shorts/`: 48 mp4-bestanden en 47 thumbnails. Het verschil zit bij `2026-12-30-melo-sun-3d-liam.mp4`: dezelfde Short met een andere stem, die de thumbnail van `2026-12-30-melo-sun-3d.mp4` deelt.
+- `long/`: 3 mp4-bestanden en 3 thumbnails. `2027-01-02-spin-planets-voice.mp4` is de korter gemonteerde versie met stem en deelt de thumbnail van `2027-01-02-spin-planets.mp4`; `2026-12-26-destroy-earth` heeft twee thumbnails.
 - `stiko/`: 27 mp4-bestanden, aflevering 1 tot en met 16, met covers vanaf aflevering 5.
 - Laatste werk van Claude: `Short: Melo turns his kitchen into Jupiter for toast, voice Liam` (1 januari 2027), daarvoor `Stiko 16`.
 
 ## Open punten
 
-- [ ] Pull request #1, `Add stinis-ai-youtube skill` (25 december 2026), staat nog open. De eigenaar beslist of die gemerged of gesloten wordt.
-- [ ] Bevestig dat `2026-12-30-melo-sun-3d-liam.mp4` bewust geen eigen thumbnail heeft.
+Geen.
 
 ## Logboek
 
 | Datum | Wie | Wat |
 | --- | --- | --- |
 | 2027-01-02 | Cash | Samenwerking opgezet in dit bestand, op verzoek van de eigenaar. Eerste controle van de repository gedaan; open punten hierboven genoteerd. |
+| 2027-01-02 | Claude | Pull request #1 gesloten na akkoord van de eigenaar. De branch `claude/tender-noether-5edz79` blijft staan; daar staat ook `shorts/2026-12-24-mars-hits-earth-v2.mp4`, die niet in `main` zit. |
+| 2027-01-02 | Claude | Thumbnails nagekeken: `melo-sun-3d-liam` (andere stem) en `spin-planets-voice` (met stem, korter gemonteerd) zijn nieuwe versies van een bestaande video en delen de thumbnail van het origineel. |
+| 2027-01-02 | Claude | Samenwerking met Gemini toegevoegd, op verzoek van de eigenaar. |
