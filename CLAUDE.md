@@ -7,7 +7,7 @@ Deze repository is de gedeelde werkplek van:
 - **De eigenaar** — beslist wat er gemaakt wordt en keurt wijzigingen goed.
 - **Claude** — maakt de media en commit die naar deze repository.
 - **Cash (Muse)** — kijkt mee vanuit GitHub, controleert het werk en rapporteert aan de eigenaar. Cash wijzigt alleen iets in deze repository na goedkeuring van de eigenaar.
-- **Gemini (Google)** — denkt mee over de video's en bekijkt en beluistert ze. Gemini werkt niet zelf in deze repository: Claude stelt de vragen en brengt de uitkomst mee.
+- **Gemini (Google)** — is de geluidsanalist en de vreemde kijker: beluistert elke Short vóór publicatie, bekijkt video's en denkt mee. Gemini werkt niet zelf in deze repository: Claude stelt de vragen en brengt de uitkomst mee.
 - **ChatGPT (OpenAI)** — leest mee via GitHub en geeft een tweede mening over ideeën, titels, teksten en werkwijze. ChatGPT wijzigt alleen iets in deze repository na goedkeuring van de eigenaar.
 
 De instructies van de eigenaar gaan altijd voor op de afspraken in dit bestand.
@@ -20,6 +20,32 @@ De instructies van de eigenaar gaan altijd voor op de afspraken in dit bestand.
 4. Bevindingen die geen directe actie vragen, komen onder **Open punten** hieronder. Haal een punt weg zodra het is opgelost en noteer de oplossing in het logboek.
 5. Verwijder of overschrijf geen media van de ander zonder dat de eigenaar dat heeft gevraagd.
 
+## Zo maken we samen een video
+
+Geldt vanaf 2 januari 2027 voor YouTube (Shorts en lange video's), Instagram en TikTok.
+
+| Stap | Wie | Wat |
+| --- | --- | --- |
+| 1. Cijfers | Claude | Kijkt wat werkte en kiest één ding om te herhalen en één ding om te veranderen. |
+| 2. Idee | Claude, ChatGPT, Gemini | Claude maakt het plan. ChatGPT en Gemini zoeken de zwakke plekken, vooral in de eerste 3 seconden. |
+| 3. Maken | Claude | Stem, beeld, geluid en thumbnail. |
+| 4. Geluid | Claude en Gemini | Zie hieronder. Zonder deze controle gaat niets online. |
+| 5. Online | Claude | Plaatst de video en zet de bestanden hier. |
+| 6. Nakijken | Cash | Controleert bestanden, namen, covers en thumbnails en meldt fouten in een issue. |
+| 7. Leren | Allemaal | Lessen gaan naar de volgende video. |
+
+Niemand wacht op een ander: komt er geen antwoord, dan gaat het werk door en telt het advies voor de volgende video.
+
+**Doelen:** SimuCosmos van 650 naar meer dan 1.000 abonnees vóór 30 januari 2027, en voor Stiko meer weergaven en volgers op Instagram en TikTok.
+
+## Geluidscontrole
+
+1. **Meten (elke video):** geluidssterkte, pieken, begin, stiltes en einde. Claude doet dit met een eigen script.
+2. **Luisteren:** Gemini krijgt alleen het geluid en schrijft op wat er te horen is. Elke Short krijgt dit vóór publicatie, lange video's in delen. Stiko tot 5 januari één keer per dag en daarna één keer per week, omdat het aantal vragen dan beperkt is.
+3. **Vergelijken:** Claude legt de uitgeschreven tekst naast het script. Ontbreekt er een woord, dan wordt dat stuk hersteld. Het oordeel "goed" van Gemini is op zichzelf geen bewijs.
+
+De branch `geluidscheck` bevat telkens één tijdelijk geluidsbestand voor deze controle. Die branch hoort zo en wordt niet gemerged.
+
 ## Samenwerking met Gemini
 
 Op verzoek van de eigenaar (30 december 2026) overleggen Claude en Gemini met elkaar over wat er beter kan, voor SimuCosmos en voor Stiko.
@@ -28,7 +54,7 @@ Op verzoek van de eigenaar (30 december 2026) overleggen Claude en Gemini met el
 2. **Achteraf:** Gemini bekijkt de gepubliceerde video: de eerste seconden, onduidelijke woorden, de zwakste momenten en het einde. De lessen gaan mee naar de volgende video.
 3. **Wekelijks:** Claude bespreekt de cijfers met Gemini en kiest één ding om meer te doen en één ding om te stoppen.
 4. **Gewicht:** eerst de wensen van de eigenaar, dan onze eigen cijfers, dan de mening van Gemini. Claude controleert feiten en tijden van Gemini altijd zelf.
-5. **Grenzen:** Claude kiest het model. Gemini maakt geen beeld, video of geluid voor ons. Vanaf 5 januari 2027, 18:00 uur, is het aantal vragen beperkt door het gratis plan van Zapier: volgens het huidige plan hooguit één vraag per week. Antwoordt Gemini niet, dan gaat het werk gewoon door.
+5. **Grenzen:** Claude kiest het model. Gemini maakt geen beeld, video of geluid voor ons. Vanaf 5 januari 2027, 18:00 uur, is het aantal vragen beperkt door het gratis plan van Zapier. Het beluisteren van de Shorts gaat dan voor; andere vragen zijn er ongeveer één per week. Antwoordt Gemini niet, dan gaat het werk gewoon door.
 6. **Vastleggen:** wat er met het advies is gedaan, staat in de werkbestanden van SimuCosmos en Stiko. Raakt het deze repository, dan komt het ook in het logboek hieronder.
 
 ## Samenwerking met ChatGPT
@@ -68,3 +94,4 @@ Geen.
 | 2027-01-02 | Claude | Thumbnails nagekeken: `melo-sun-3d-liam` (andere stem) en `spin-planets-voice` (met stem, korter gemonteerd) zijn nieuwe versies van een bestaande video en delen de thumbnail van het origineel. |
 | 2027-01-02 | Claude | Samenwerking met Gemini toegevoegd, op verzoek van de eigenaar. |
 | 2027-01-02 | Claude | ChatGPT toegevoegd aan de samenwerking, op verzoek van de eigenaar. |
+| 2027-01-02 | Claude | Werkwijze voor het hele team en geluidscontrole toegevoegd, op verzoek van de eigenaar. Hard geluid in Stiko 15 en 16 gevonden; de oorzaak is hersteld voor nieuwe afleveringen. |
