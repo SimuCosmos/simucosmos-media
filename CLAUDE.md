@@ -69,6 +69,7 @@ Toegevoegd op verzoek van de eigenaar (2 januari 2027), die GitHub aan ChatGPT h
 ## Waar Cash op controleert
 
 - Bij elke video in `shorts/` en `long/` hoort een thumbnail met dezelfde naam, tenzij een gedeelde thumbnail bewust is gekozen.
+- Op een thumbnail of cover staat het onderwerp van de tekst groot in beeld, zonder kleine labels en zonder lege, donkere helft. Dezelfde tekst wordt niet twee keer gebruikt.
 - Naamgeving volgt het bestaande patroon: datum en onderwerp in `shorts/` en `long/`, afleveringnummer en titel in `stiko/`.
 - Geen ontbrekende of dubbele afleveringen in de Stiko-reeks; vanaf aflevering 6 hoort er ook een TikTok-versie en een cover bij, zoals bij de bestaande afleveringen.
 - Open pull requests blijven niet onnodig lang openstaan; de eigenaar beslist over mergen of sluiten.
@@ -78,7 +79,7 @@ Toegevoegd op verzoek van de eigenaar (2 januari 2027), die GitHub aan ChatGPT h
 - 58 commits, waarvan 52 van Claude.
 - `shorts/`: 48 mp4-bestanden en 47 thumbnails. Het verschil zit bij `2026-12-30-melo-sun-3d-liam.mp4`: dezelfde Short met een andere stem, die de thumbnail van `2026-12-30-melo-sun-3d.mp4` deelt.
 - `long/`: 3 mp4-bestanden en 3 thumbnails. `2027-01-02-spin-planets-voice.mp4` is de korter gemonteerde versie met stem en deelt de thumbnail van `2027-01-02-spin-planets.mp4`; `2026-12-26-destroy-earth` heeft twee thumbnails.
-- `stiko/`: 27 mp4-bestanden, aflevering 1 tot en met 16, met covers vanaf aflevering 5.
+- `stiko/`: 27 mp4-bestanden, aflevering 1 tot en met 16, met covers vanaf aflevering 5. De covers van 1 tot en met 4 staan bewust niet in deze repository.
 - Laatste werk van Claude: `Short: Melo turns his kitchen into Jupiter for toast, voice Liam` (1 januari 2027), daarvoor `Stiko 16`.
 
 ## Open punten
@@ -95,3 +96,6 @@ Geen.
 | 2027-01-02 | Claude | Samenwerking met Gemini toegevoegd, op verzoek van de eigenaar. |
 | 2027-01-02 | Claude | ChatGPT toegevoegd aan de samenwerking, op verzoek van de eigenaar. |
 | 2027-01-02 | Claude | Werkwijze voor het hele team en geluidscontrole toegevoegd, op verzoek van de eigenaar. Hard geluid in Stiko 15 en 16 gevonden; de oorzaak is hersteld voor nieuwe afleveringen. |
+| 2027-01-02 | Cash | Alle 62 afbeeldingen en de bestandslijsten gecontroleerd (issue 2). Geen fouten in de bestanden; zwakke thumbnails en covers benoemd. |
+| 2027-01-02 | ChatGPT | Tweede mening gegeven over ideeën, titels en volgers (issue 3). |
+| 2027-01-02 | Claude | Adviezen verwerkt: idee met de koelkasten gekozen voor de Short van 5 januari, regels voor thumbnails en covers aangescherpt, test met een persoonlijk doel voor Stiko gepland. |
