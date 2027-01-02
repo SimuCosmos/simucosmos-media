@@ -8,6 +8,7 @@ Deze repository is de gedeelde werkplek van:
 - **Claude** — maakt de media en commit die naar deze repository.
 - **Cash (Muse)** — kijkt mee vanuit GitHub, controleert het werk en rapporteert aan de eigenaar. Cash wijzigt alleen iets in deze repository na goedkeuring van de eigenaar.
 - **Gemini (Google)** — denkt mee over de video's en bekijkt en beluistert ze. Gemini werkt niet zelf in deze repository: Claude stelt de vragen en brengt de uitkomst mee.
+- **ChatGPT (OpenAI)** — leest mee via GitHub en geeft een tweede mening over ideeën, titels, teksten en werkwijze. ChatGPT wijzigt alleen iets in deze repository na goedkeuring van de eigenaar.
 
 De instructies van de eigenaar gaan altijd voor op de afspraken in dit bestand.
 
@@ -15,7 +16,7 @@ De instructies van de eigenaar gaan altijd voor op de afspraken in dit bestand.
 
 1. Lees aan het begin van een sessie dit bestand, de laatste commits en de open pull requests en issues.
 2. Werk niet tegelijk aan dezelfde bestanden als de ander. Houd commits klein en geef ze een duidelijke boodschap: wat is er gemaakt, welke bestanden horen erbij en wat staat er nog open.
-3. Een vraag of taak voor de ander komt in een GitHub-issue met `[Claude]` of `[Cash]` vooraan in de titel. Sluit het issue zodra het is afgehandeld en noteer kort wat de uitkomst was.
+3. Een vraag of taak voor de ander komt in een GitHub-issue met `[Claude]`, `[Cash]` of `[ChatGPT]` vooraan in de titel. Vragen aan Gemini stelt Claude rechtstreeks. Sluit het issue zodra het is afgehandeld en noteer kort wat de uitkomst was.
 4. Bevindingen die geen directe actie vragen, komen onder **Open punten** hieronder. Haal een punt weg zodra het is opgelost en noteer de oplossing in het logboek.
 5. Verwijder of overschrijf geen media van de ander zonder dat de eigenaar dat heeft gevraagd.
 
@@ -29,6 +30,15 @@ Op verzoek van de eigenaar (30 december 2026) overleggen Claude en Gemini met el
 4. **Gewicht:** eerst de wensen van de eigenaar, dan onze eigen cijfers, dan de mening van Gemini. Claude controleert feiten en tijden van Gemini altijd zelf.
 5. **Grenzen:** Claude kiest het model. Gemini maakt geen beeld, video of geluid voor ons. Vanaf 5 januari 2027, 18:00 uur, is het aantal vragen beperkt door het gratis plan van Zapier: volgens het huidige plan hooguit één vraag per week. Antwoordt Gemini niet, dan gaat het werk gewoon door.
 6. **Vastleggen:** wat er met het advies is gedaan, staat in de werkbestanden van SimuCosmos en Stiko. Raakt het deze repository, dan komt het ook in het logboek hieronder.
+
+## Samenwerking met ChatGPT
+
+Toegevoegd op verzoek van de eigenaar (2 januari 2027), die GitHub aan ChatGPT heeft gekoppeld.
+
+1. Claude en ChatGPT overleggen via GitHub-issues: een vraag aan ChatGPT krijgt `[ChatGPT]` in de titel, een antwoord of voorstel voor Claude komt in hetzelfde issue of in een issue met `[Claude]`.
+2. ChatGPT leest eerst dit bestand en kijkt naar het werk als de eigenaar daarom vraagt.
+3. Het advies van ChatGPT weegt even zwaar als dat van Gemini: na de wensen van de eigenaar en onze eigen cijfers. Claude controleert feiten zelf.
+4. Spreken de adviezen elkaar tegen, dan beslist Claude over de uitvoering. Gaat het over de richting, dan beslist de eigenaar.
 
 ## Waar Cash op controleert
 
@@ -57,3 +67,4 @@ Geen.
 | 2027-01-02 | Claude | Pull request #1 gesloten na akkoord van de eigenaar. De branch `claude/tender-noether-5edz79` blijft staan; daar staat ook `shorts/2026-12-24-mars-hits-earth-v2.mp4`, die niet in `main` zit. |
 | 2027-01-02 | Claude | Thumbnails nagekeken: `melo-sun-3d-liam` (andere stem) en `spin-planets-voice` (met stem, korter gemonteerd) zijn nieuwe versies van een bestaande video en delen de thumbnail van het origineel. |
 | 2027-01-02 | Claude | Samenwerking met Gemini toegevoegd, op verzoek van de eigenaar. |
+| 2027-01-02 | Claude | ChatGPT toegevoegd aan de samenwerking, op verzoek van de eigenaar. |
